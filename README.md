@@ -32,32 +32,32 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-10 by Norwegian Customs (Tolletaten) — 22 rates. Updated 2026-12-10.</summary>
+<summary>Table as text: published 2026-12-24 by Norwegian Customs (Tolletaten) — 22 rates. Updated 2026-12-24.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | NOK | reference | 6.489 |
-| CAD | NOK | reference | 6.828 |
-| CHF | NOK | reference | 11.6792 |
-| CNY | NOK | reference | 1.4716 |
-| CZK | NOK | reference | 0.4387 |
-| DKK | NOK | reference | 1.4353 |
-| EUR | NOK | reference | 10.728 |
-| GBP | NOK | reference | 12.821 |
-| HKD | NOK | reference | 1.25 |
-| HUF | NOK | reference | 0.02881 |
-| INR | NOK | reference | 0.10555 |
-| JPY | NOK | reference | 0.06165 |
-| KRW | NOK | reference | 0.00727 |
-| NZD | NOK | reference | 5.343 |
-| PKR | NOK | reference | 0.03548 |
-| PLN | NOK | reference | 2.406 |
-| RON | NOK | reference | 2.006 |
-| SEK | NOK | reference | 0.9547 |
-| SGD | NOK | reference | 7.595 |
-| THB | NOK | reference | 0.28808 |
-| USD | NOK | reference | 9.807 |
-| ZAR | NOK | reference | 0.56 |
+| AUD | NOK | reference | 6.518 |
+| CAD | NOK | reference | 6.955 |
+| CHF | NOK | reference | 11.6038 |
+| CNY | NOK | reference | 1.4835 |
+| CZK | NOK | reference | 0.44056 |
+| DKK | NOK | reference | 1.4376 |
+| EUR | NOK | reference | 10.744 |
+| GBP | NOK | reference | 12.84 |
+| HKD | NOK | reference | 1.262 |
+| HUF | NOK | reference | 0.02908 |
+| INR | NOK | reference | 0.10664 |
+| JPY | NOK | reference | 0.06163 |
+| KRW | NOK | reference | 0.00753 |
+| NZD | NOK | reference | 5.34 |
+| PKR | NOK | reference | 0.0358 |
+| PLN | NOK | reference | 2.425 |
+| RON | NOK | reference | 2.0086 |
+| SEK | NOK | reference | 0.9581 |
+| SGD | NOK | reference | 7.646 |
+| THB | NOK | reference | 0.29209 |
+| USD | NOK | reference | 9.888 |
+| ZAR | NOK | reference | 0.568 |
 
 </details>
 
